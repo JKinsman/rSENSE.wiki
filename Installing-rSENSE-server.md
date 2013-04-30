@@ -48,3 +48,16 @@ Install Passenger
 Install Passenger module
 
 `passenger-install-apache2-module` 
+
+## Set Up rSENSE
+Clone the repository
+
+`git clone git://github.com/isenseDev/rSENSE.git`
+
+Run Migrations
+
+`rake db:migrate RAILS_ENV="production" `
+
+Precompile Assets
+
+`bundle exec rake assets:precompile`
