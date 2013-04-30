@@ -1,4 +1,4 @@
-_This install was done on a bare ubuntu 12.04 distro. _
+_This install was done on a bare ubuntu 12.04 distro._
 
 ## Install RVM
 First make sure apt is up to date:
@@ -19,3 +19,32 @@ I needed to install the following
 `sudo apt-get install libreadline6-dev zlib1g-dev libssl-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev autoconf libgdbm-dev libncurses5-dev automake libtool pkg-config libffi-dev bison`
 
 ## Install Ruby
+Install ruby 1.9.3
+
+`rvm install 1.9.3`
+
+Make it default 
+
+`rvm use 1.9.3 --default`
+
+## Install Rails
+Get current gems
+
+`rvm rubygems current`
+
+Install rails
+
+`gem install rails`
+
+## Install Passenger
+Passenger will complain if you dont have these first
+
+`sudo apt-get install libcurl4-openssl-dev apache2-mpm-prefork apache2-prefork-dev libapr1-dev libaprutil1-dev`
+
+Install Passenger
+
+`gem install passenger`
+
+Install Passenger module
+
+`passenger-install-apache2-module` 
