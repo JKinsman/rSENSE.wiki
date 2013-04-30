@@ -49,6 +49,8 @@ Add mongo to sources list
 
 `sudo apt-get install mongodb-10gen`
 
+You will need to create the folders (with permissions) that mongo will almost certainly complain about not having. Usually /data/db
+
 ## Install Passenger
 Passenger will complain if you dont have these first
 
