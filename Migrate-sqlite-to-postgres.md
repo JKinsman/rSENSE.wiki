@@ -22,3 +22,4 @@ After pulling the patch
     # Create the postgres production database
     RAILS_ENV=production rake db:create db:schema:load
     RAILS_ENV=production rake db:data:load
+    touch tmp/restart.txt
