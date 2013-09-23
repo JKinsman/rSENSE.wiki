@@ -1,4 +1,3 @@
-
 Before pulling the git patch:
 
     # Important! Save the data.
@@ -10,9 +9,13 @@ Before pulling the git patch:
     createuser -dRS rsense
     createdb -Eutf8 -Orsense rsense_production
 
+Then
+
     # Pull the branch
     git pull whatever
     bundle install
+
+After pulling the patch
 
     # Create the postgres production database
     RAILS_ENV=production rake db:create db:schema:load
