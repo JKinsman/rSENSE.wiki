@@ -12,7 +12,9 @@ Before pulling the git patch:
 Then
 
     # Pull the branch
+    chmod a-x .git/hooks/post-merge
     git pull whatever
+    chmod a+x .git/hooks/post-merge
     bundle install
 
 After pulling the patch
