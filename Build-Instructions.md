@@ -51,8 +51,8 @@ When merging a pull request...
 
 <b>V. Push to live</b><br>
 <ol>
-<li>While still logged into rsense@rsense-dev.cs.uml.edu, run ./release.rb minor (or major)
-ssh rsense@rsense.cs.uml.edu run ./deploy v2.0 (use the version number from dev)</li>
+<li>While still logged into rsense@rsense-dev.cs.uml.edu, run ./release.rb minor (or major)</li>
+<li>ssh rsense@rsense.cs.uml.edu run ./deploy v2.0 (use the version number from dev)</li>
 <li>Poke fun at live to make sure stuff actually works.</li>
 </ol><br>
 
