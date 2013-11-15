@@ -4,3 +4,4 @@ Steps to migrate from Amazon S3 to local data storage:
 
 `sudo rm -rf /var/lib/mongodb`
 
+2. Run the migration
