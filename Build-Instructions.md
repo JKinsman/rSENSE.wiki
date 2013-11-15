@@ -22,6 +22,7 @@ When merging a pull request...
 <li>If pull request does pass, verify the code is doing what you want it to do.
 <ul>
 <li>Don’t pull console.logs unless fatal something is occurring (handler of exception for page)</li>
+<li>Don’t pull anything with more than 1 inline style</li>
 </ul>
 </li>
 <li>Merge pull request.</li>
@@ -33,7 +34,7 @@ When merging a pull request...
 <ol>
 <li>ssh rsense@rsense-dev.cs.uml.edu</li>
 <li>cd rSENSE</li>
-<li>pull origin master</li>
+<li>git pull origin master</li>
 </ol>
 
 <b>III. Mobile people do testing</b><br>
