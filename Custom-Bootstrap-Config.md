@@ -14,7 +14,9 @@ We use the following:
 * Input Groups
 * Navs
 * Navbar
+* Pagination (12/12)
 * Labels
+* Badges (12/12)
 * Alerts
 * Media Items
 * Panels
