@@ -18,6 +18,7 @@ We use the following:
 * Labels
 * Badges (12/12)
 * Alerts
+* Progress bars
 * Media Items
 * Panels
 * Wells
