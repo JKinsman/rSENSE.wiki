@@ -69,8 +69,12 @@ Clone the repository
 
 `RAILS_ENV="production" rake db:schema:load`
 
-`bundle exec rake assets:precompile`
+`RAILS_ENV="production" bundle exec rake assets:precompile`
 
 ## Restart apache to make it work
 
 `sudo service apache2 restart`
+
+## Copy out any utility scripts you want.
+
+In the `doc` directory, there's a git post-merge script which can optionally go in .git/hooks and a deploy.rb script that goes in $HOME.
