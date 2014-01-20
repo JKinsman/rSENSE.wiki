@@ -71,6 +71,16 @@ Clone the repository
 
 `RAILS_ENV="production" bundle exec rake assets:precompile`
 
+## Set the server hostname correctly
+
+`sudo hostname whatever`
+
+Edit /etc/hostname so it persists across reboots.
+
+## Install some more rSENSE prereqs
+
+`sudo apt-get imagemagick`
+
 ## Restart apache to make it work
 
 `sudo service apache2 restart`
