@@ -79,7 +79,7 @@ Edit /etc/hostname so it persists across reboots.
 
 ## Install some more rSENSE prereqs
 
-`sudo apt-get imagemagick`
+`sudo apt-get imagemagick zip`
 
 ## Restart apache to make it work
 
