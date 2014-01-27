@@ -9,7 +9,7 @@
  </thead>
  <tbody>
   <tr>
-   <td>POST</td><td>Login</td><td>isenseproject.org/api/v1/login?email=XXXX&password=XXXX</td>
+   <td>POST</td><td>Login</td><td>isenseproject.org/api/v1/login?email=XXXX&password=XXXX</td><td>email, password</td>
   </tr>
   <tr><td colspan="3">Success: {"authenticity_token":"0wM0wzkjhOg3iPiuGNhprtGzhyTbks2Qw/gBU/5lt4o="}</td></tr>
  </tbody>
