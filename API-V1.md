@@ -28,6 +28,6 @@
   <tr>
    <td>GET</td><td>projects</td><td>isenseproject.org/api/v1/projects?</td><td>sort, order, search, page, per_page</td>
   </tr>
-  <tr><td colspan="3">Success: {"authenticity_token":"0wM0wzkjhOg3iPiuGNhprtGzhyTbks2Qw/gBU/5lt4o="}</td></tr>
+  <tr><td colspan="4">Success: Array<projects></td></tr>
  </tbody>
 </table> 
