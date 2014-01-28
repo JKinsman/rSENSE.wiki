@@ -3,7 +3,7 @@ Last Updated: November 15, 2013
 <hr>
 
 **I. Merging Pull Requests** <br>
-Merge pull requests throughout the week.  Merge all pull requests before pushing to dev on Friday.
+Merge pull requests throughout the week. Merge pull requests in the order they were created. Also, if someone makes a pull request, it is fair game to pull. This means that no one should be making a pull request unless it is 100% ready to be pulled.
 
 When merging a pull request...
 <ol>
@@ -18,7 +18,7 @@ When merging a pull request...
 <li>This information is also on Travis (https://travis-ci.org/). Sign in using GitHub credentials and go to isenseDev/rSENSE repository.</li>
 </ul>
 </li>
-<li>If pull request does NOT pass test on Travis, click the job on Travis and determine the issue. Write top level comment or add a comment to the line in the pull request to alert person who the coded it to fix the problem OR fix it yourself</li>
+<li>If pull request does NOT pass tests on Travis, click the job on Travis and determine what went wrong. Write a top level comment or add a comment on a specific line in the pull request to alert the person who the coded it to fix the problem OR fix it yourself. STOP HERE.</li>
 <li>If pull request does pass, verify the code is doing what you want it to do.
 <ul>
 <li>Don’t pull console.logs unless fatal something is occurring (handler of exception for page)</li>
@@ -52,9 +52,17 @@ When merging a pull request...
 
 <b>V. Push to live</b><br>
 <ol>
-<li>While still logged into rsense@rsense-dev.cs.uml.edu, run ./release.rb minor (or major)</li>
+<li>While still logged into rsense@rsense-dev.cs.uml.edu, run git describe --tags</li>
+<li>git push tag v.4.1 (new tag for release)</li>
+<li>git push tags --tags</li>
+<li>logout</li>
 <li>ssh rsense@rsense.cs.uml.edu</li>
-<li>Run ./deploy v2.0 (use the version number from dev)</li>
+<li>cd rSENSE</li>
+<li>git status</li>
+<li>git checkout <uncommitted files></li>
+<li>git checkout v.4.0 (last release tag)</li>
+<li>cd ..</li>
+<li>Run ./deploy.rb v4.1 (current release tag)</li>
 <li>Poke fun at live to make sure stuff actually works.</li>
 </ol><br>
 
