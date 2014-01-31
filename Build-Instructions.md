@@ -52,8 +52,9 @@ When merging a pull request...
 
 <b>V. Push to live</b><br>
 <ol>
-<li>While still logged into rsense@rsense-dev.cs.uml.edu, run git describe --tags</li>
-<li>git push tag v.4.1 (new tag for release)</li>
+<li>While still logged into rsense@rsense-dev.cs.uml.edu, run git describe --tags (to view tags)</li>
+<li>git tag v4.1 (to add new tag name)</li>
+<li>git push tag v4.1 (new tag for release)</li>
 <li>git push tags --tags</li>
 <li>logout</li>
 <li>ssh rsense@rsense.cs.uml.edu</li>
